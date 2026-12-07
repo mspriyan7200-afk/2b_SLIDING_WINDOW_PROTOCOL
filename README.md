@@ -29,6 +29,7 @@ while True:
             print(ack) 
             i+=s 
 ```
+server.py
 ```python
 import socket 
 s=socket.socket() 
